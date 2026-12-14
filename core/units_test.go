@@ -36,6 +36,12 @@ func TestDollarsAsMicros(t *testing.T) {
 		{"one_dollar", 1, 1_000_000},
 		{"fractional", 0.25, 250_000},
 		{"negative", -2.5, -2_500_000},
+		{"rounds_up_0.127295", 0.127295, 127_295},
+		{"rounds_up_0.064244", 0.064244, 64_244},
+		{"rounds_up_0.008112", 0.008112, 8_112},
+		{"rounds_down", 0.0000014, 1},
+		{"negative_rounds", -0.127295, -127_295},
+		{"large", 12_345.678901, 12_345_678_901},
 	}
 	for _, tc := range cases {
 		t.Run(tc.name, func(t *testing.T) {
