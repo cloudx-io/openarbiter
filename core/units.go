@@ -1,7 +1,5 @@
 package core
 
-import "math"
-
 // ZeroDollars is the zero value of [MicroDollars]. It exists so callers
 // returning an absent revenue have an obvious sentinel to reach for.
 const ZeroDollars = MicroDollars(0)
@@ -29,10 +27,9 @@ func (md MicroDollars) AsMicros() MicroDollars {
 // Dollars is a per-impression revenue expressed in dollars.
 type Dollars float64
 
-// AsMicros converts a [Dollars] amount into [MicroDollars], rounding to the
-// nearest micro (half away from zero).
+// AsMicros converts a [Dollars] amount into [MicroDollars].
 func (d Dollars) AsMicros() MicroDollars {
-	return MicroDollars(math.Round(float64(d) * 1_000_000))
+	return MicroDollars(d * 1_000_000)
 }
 
 // DollarsPerMille is a revenue rate expressed in dollars per thousand
