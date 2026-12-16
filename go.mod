@@ -2,7 +2,7 @@ module github.com/cloudx-io/openarbiter
 
 go 1.27
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/cloudx-io/openauction v0.0.0-20261015162644-6894ac2467d7
@@ -20,7 +20,7 @@ require (
 	github.com/shopspring/decimal v1.6.0 // indirect
 	github.com/x448/float16 v0.8.4 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
-	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/net v0.64.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.51.0 // indirect
 )
